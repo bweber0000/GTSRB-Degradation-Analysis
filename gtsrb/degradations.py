@@ -7,13 +7,17 @@ randomness. Outputs may leave [0, 1]; the pipeline clamps and quantizes afterwar
 Calibration criterion: at severity 5 the exact class is still (just barely) legible on images that
 are clear when undegraded, e.g. the digits of a 30 km/h sign. All four share that visual endpoint;
 they are not matched in difficulty for the model.
+
+LOCKED after the E0 baseline (seed 0): on validation, accuracy declines gradually with severity for
+all four (clean 98.3%; severity 5: darkness 74.7%, blur 71.1%, noise 60.0%, fog 42.2%). Changing
+these values invalidates every saved result.
 """
 import math
 
 import torch
 import torchvision.transforms.functional as TF
 
-#parameter value for severities 1..5 (edit here to recalibrate)
+#parameter value for severities 1..5 (locked, see above)
 SEVERITY_PARAMS = {
     "blur":     [0.6, 0.9, 1.2, 1.6, 2.0],       # Gaussian sigma, pixels of the 48x48 image
     "noise":    [0.02, 0.04, 0.06, 0.08, 0.10],  # noise std, [0, 1] units
