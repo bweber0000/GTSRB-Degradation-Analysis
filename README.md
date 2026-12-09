@@ -14,7 +14,7 @@ Does robustness learned for one image degradation (blur, noise, darkness, fog) c
 | `gtsrb/experiments.py` | E0–E13 definitions and seeds |
 | `gtsrb/runner.py` | Resumable runner: one folder of results per (experiment, seed) |
 | `GTSRB-Degradation-Analysis.ipynb` | Walkthrough of the pipeline and degradation calibration |
-| `colab_runner.ipynb` | Runs the experiments on a Colab/Kaggle GPU, saving to Google Drive |
+| `colab_runner.ipynb` | Runs the experiments on a Colab GPU, saving to Google Drive |
 | `tests/` | Pipeline checks: `python -m pytest tests` |
 
 ## Setup (local)
@@ -27,8 +27,6 @@ python -m pytest tests          # first run downloads GTSRB and builds the 48x48
 ## Running experiments
 
 **On Colab (GPU):** open `colab_runner.ipynb` in Colab, pick a GPU runtime, add a GitHub token with read access to this repo as a Colab secret named `GITHUB_TOKEN`, then *Run all*. Each finished run is saved to `MyDrive/gtsrb/results/`. If the session disconnects, run all again: finished runs are skipped.
-
-**On Kaggle (GPU):** same notebook; turn on *Internet* and a GPU accelerator, add `GITHUB_TOKEN` under *Add-ons → Secrets*. Results go to `/kaggle/working/gtsrb/results/`; download that folder when done.
 
 **Locally / any machine:**
 
