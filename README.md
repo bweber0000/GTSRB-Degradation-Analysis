@@ -17,6 +17,7 @@ Does robustness learned for one image degradation (blur, noise, darkness, fog) c
 | `GTSRB-Degradation-Analysis.ipynb` | Walkthrough of the pipeline and degradation calibration |
 | `analysis.ipynb` | Results for RQ1–RQ3: figures, tables and findings, from `results/` |
 | `figures/` | Figures saved by `analysis.ipynb` |
+| `figures/slides/` | Presentation figures: `python -m gtsrb.slide_figures` |
 | `colab_runner.ipynb` | Runs the experiments on a Colab GPU, saving to Google Drive |
 | `tests/` | Pipeline checks: `python -m pytest tests` |
 
