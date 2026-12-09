@@ -13,7 +13,10 @@ Does robustness learned for one image degradation (blur, noise, darkness, fog) c
 | `gtsrb/metrics.py` | Accuracy, macro-F1, degraded accuracy, relative drop, transfer gain, gap recovered |
 | `gtsrb/experiments.py` | E0–E13 definitions and seeds |
 | `gtsrb/runner.py` | Resumable runner: one folder of results per (experiment, seed) |
+| `gtsrb/analysis.py` | Tables and figures from saved results (transfer gain, gap recovered, 2-std rule, per-class F1, confusions) |
 | `GTSRB-Degradation-Analysis.ipynb` | Walkthrough of the pipeline and degradation calibration |
+| `analysis.ipynb` | Results for RQ1–RQ3: figures, tables and findings, from `results/` |
+| `figures/` | Figures saved by `analysis.ipynb` |
 | `colab_runner.ipynb` | Runs the experiments on a Colab GPU, saving to Google Drive |
 | `tests/` | Pipeline checks: `python -m pytest tests` |
 
