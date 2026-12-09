@@ -45,7 +45,7 @@ Each run writes `results/{exp}/seed{n}/`:
 - `metrics.json`: accuracy and macro-F1 on the clean set and every degraded set (4 degradations × 5 severities), for val and test. Written last, so it also marks the run complete.
 - `history.json`: per-epoch train/val loss, accuracy, val macro-F1, learning rate.
 - `preds.npz`: predictions on every set, for per-class F1 and confusion analysis without retraining.
-- `model.pt`: weights from the best epoch.
+- `model.pt`: weights from the best epoch (not in git; kept on Drive in `MyDrive/gtsrb/results/`).
 - `config.json`: experiment, hyperparameters, severities, normalization, device, git commit.
 
 `gtsrb.runner.load_results(out_dir)` loads every completed run into one table.

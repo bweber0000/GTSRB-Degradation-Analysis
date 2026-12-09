@@ -1,0 +1,71 @@
+{
+ "experiment": {
+  "id": "E13",
+  "description": "Baseline without dropout, batch norm, weight decay",
+  "research_question": "RQ3",
+  "train_degradations": [],
+  "dropout": false,
+  "batchnorm": false,
+  "weight_decay": false
+ },
+ "seed": 2,
+ "train_config": {
+  "max_epochs": 30,
+  "patience": 5,
+  "batch_size": 128,
+  "lr": 0.001,
+  "weight_decay": 0.0,
+  "degrade_p": 0.5,
+  "class_weighted_loss": false,
+  "amp": true,
+  "limit_batches": null
+ },
+ "severity_params": {
+  "blur": [
+   0.6,
+   0.9,
+   1.2,
+   1.6,
+   2.0
+  ],
+  "noise": [
+   0.02,
+   0.04,
+   0.06,
+   0.08,
+   0.1
+  ],
+  "darkness": [
+   0.6,
+   0.45,
+   0.32,
+   0.22,
+   0.15
+  ],
+  "fog": [
+   0.3,
+   0.45,
+   0.6,
+   0.7,
+   0.78
+  ]
+ },
+ "fog_gray": 0.5,
+ "normalization": {
+  "mean": [
+   0.34195321798324585,
+   0.3123417794704437,
+   0.3212137520313263
+  ],
+  "std": [
+   0.2743755877017975,
+   0.26169553399086,
+   0.2674296796321869
+  ]
+ },
+ "split_seed": 42,
+ "eval_seed": 1234,
+ "device": "Tesla T4",
+ "torch": "2.14.1+cu130",
+ "git_commit": "1c9eb506ef40feaf5cd4291a2c4ea339fcc9e047"
+}

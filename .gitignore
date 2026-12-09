@@ -1,6 +1,6 @@
 /.venv/
 data/
-results/
+results/**/model.pt
 *.log
 __pycache__/
 .pytest_cache/
